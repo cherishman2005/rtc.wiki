@@ -22,6 +22,10 @@ H.264、HEVC、VP9、VP8、MPEG2和MPEG4的硬件加速解码***
 
 能够使用FFmpeg中的共享CUDA上下文实现添加自定义的高性能CUDA过滤器
 
+# cuda驱动
+
+- [https://developer.nvidia.com/cuda-toolkit-archive](https://developer.nvidia.com/cuda-toolkit-archive)
+
 # 参考链接
 - [FFmpeg集成到GPU](https://www.cnblogs.com/wujianming-110117/p/13235658.html)
 - [【视频开发】【CUDA开发】ffmpeg nvenc编码](https://blog.csdn.net/LG1259156776/article/details/73274202)
