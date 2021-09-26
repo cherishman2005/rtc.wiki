@@ -1,1 +1,23 @@
-Welcome to the rtc wiki!
+# FFmpeg GPU硬件加速
+
+GPU加速视频处理集成到最流行的开源多媒体工具中。
+
+FFmpeg是最流行的开源多媒体操作工具之一，它有一个插件库，可以应用于音频和视频处理管道的各个部分，并在世界各地得到广泛采用。
+
+视频编码、解码和转码是FFmpeg最流行的应用之一。由于FFmpeg和libav社区的支持以及NVIDIA工程师的贡献，这两个工具现在都支持本机NVIDIA GPU硬件加速的视频编码和解码，通过整合NVIDIA视频编解码器SDK。
+
+利用FFmpeg的音频编解码器、流muxing和RTP协议，FFmpeg与NVIDIA视频编解码器SDK的集成实现了高性能硬件加速的视频管道。
+
+# FFmpeg uses Video Codec SDK
+
+FFmpeg支持由NVIDIA GPU上的视频硬件加速的以下功能：
+
+H.264和HEVC的硬件加速编码*
+
+H.264、HEVC、VP9、VP8、MPEG2和MPEG4的硬件加速解码***
+
+对编码设置（如编码预设、速率控制和其他视频质量参数）进行精确控制
+
+使用FFmpeg中的内置过滤器创建高性能的端到端硬件加速视频处理、1:N编码和1:N转码管道
+
+能够使用FFmpeg中的共享CUDA上下文实现添加自定义的高性能CUDA过滤器
