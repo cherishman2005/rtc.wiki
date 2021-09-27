@@ -18,3 +18,14 @@ Hardware acceleration methods:
 cuda
 cuvid
 ```
+
+### 查询h264_nvenc硬件编码支持的所有选项
+
+```
+ffmpeg -h encoder=h264_nvenc
+```
+
+
+# 参考链接
+
+- [https://arstech.net/ffmpeg-gpu-transcoding-examples/](https://arstech.net/ffmpeg-gpu-transcoding-examples/)
