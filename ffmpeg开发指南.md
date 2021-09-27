@@ -24,6 +24,12 @@ cuvid
 ```
 ffmpeg -h encoder=h264_nvenc
 ```
+## ffmpeg转码指令
+
+转码指令（将1080p转为720p）
+```
+ffmpeg -i media2_0.mp4 -r 30 -s hd720 media2_720p.mp4
+```
 
 # ffplay
 
