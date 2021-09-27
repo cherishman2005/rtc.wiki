@@ -37,3 +37,5 @@ ffplay -i output.flv
 # 参考链接
 
 - [https://arstech.net/ffmpeg-gpu-transcoding-examples/](https://arstech.net/ffmpeg-gpu-transcoding-examples/)
+
+- [ffmpeg-webrtc开发书籍](https://github.com/mobinsheng/books)
