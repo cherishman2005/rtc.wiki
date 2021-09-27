@@ -40,3 +40,5 @@ Telsa T4一张卡转码压测
 # 参考链接
 - [FFmpeg集成到GPU](https://www.cnblogs.com/wujianming-110117/p/13235658.html)
 - [【视频开发】【CUDA开发】ffmpeg nvenc编码](https://blog.csdn.net/LG1259156776/article/details/73274202)
+
+- [GPU视频编解码及性能质量测试基础](https://blog.csdn.net/Mrhiuser/article/details/50824648)
