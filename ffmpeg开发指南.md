@@ -29,13 +29,21 @@ ffmpeg -h encoder=h264_nvenc
 
 ## ffplay播放
 
+### 播放flv
 ```
 ffplay -i output.flv
 ```
 
+### 播放yuv
+
+```
+ffplay -f rawvideo -video_size 1280x720  2314776959-1280x720.yuv
+```
 
 # 参考链接
 
 - [https://arstech.net/ffmpeg-gpu-transcoding-examples/](https://arstech.net/ffmpeg-gpu-transcoding-examples/)
 
 - [ffmpeg-webrtc开发书籍](https://github.com/mobinsheng/books)
+
+- [https://github.com/mobinsheng](https://github.com/mobinsheng)
