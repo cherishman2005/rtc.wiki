@@ -25,6 +25,14 @@ cuvid
 ffmpeg -h encoder=h264_nvenc
 ```
 
+# ffplay
+
+## ffplay播放
+
+```
+ffplay -i output.flv
+```
+
 
 # 参考链接
 
