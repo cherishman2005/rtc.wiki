@@ -69,3 +69,5 @@ libswscale： 实现了色彩转换和缩放工能。
 - [ffmpeg-webrtc开发书籍](https://github.com/mobinsheng/books)
 
 - [https://github.com/mobinsheng](https://github.com/mobinsheng)
+
+- [音视频编解码流程与如何使用 FFMPEG 命令进行音视频处理](https://blog.csdn.net/agora_cloud/article/details/120306803)
