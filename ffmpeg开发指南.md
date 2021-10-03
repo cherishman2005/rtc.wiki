@@ -46,6 +46,22 @@ ffplay -i output.flv
 ffplay -f rawvideo -video_size 1280x720  2314776959-1280x720.yuv
 ```
 
+# FFMPEG 目录及作用
+
+libavcodec： 提供了一系列编码器的实现。
+
+libavformat： 实现在流协议，容器格式及其本 IO 访问。
+
+libavutil： 包括了 hash 器，解码器和各利工具函数。
+
+libavfilter： 提供了各种音视频过滤器。
+
+libavdevice： 提供了访问捕获设备和回放设备的接口。
+
+libswresample： 实现了混音和重采样。
+
+libswscale： 实现了色彩转换和缩放工能。
+
 # 参考链接
 
 - [https://arstech.net/ffmpeg-gpu-transcoding-examples/](https://arstech.net/ffmpeg-gpu-transcoding-examples/)
