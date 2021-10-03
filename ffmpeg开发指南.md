@@ -38,6 +38,11 @@ ffmpeg -i media2_0.mp4 -r 30 -s hd720 media2_720p.mp4
 ffmpeg -i 输入.mp4 -vcodec copy -acodec copy 输出.flv
 ```
 
+### yuv(-pix_fmt nv12)
+
+在使用FFMpeg时，发现使用选项“-pixel_format nv12”时，得到的文件实际上是yuv420p格式的，不是NV12格式。需要使用选项“-pix_fmt nv12”，才能得到NV12格式的文件。如果格式不对，播放出来的图像是不正确的。
+
+
 # ffplay
 
 ## ffplay播放
@@ -80,3 +85,5 @@ libswscale： 实现了色彩转换和缩放工能。
 - [音视频编解码流程与如何使用 FFMPEG 命令进行音视频处理](https://blog.csdn.net/agora_cloud/article/details/120306803)
 
 - [如何使用FFmpeg filter对YUV进行图像处理](https://www.codenong.com/j5dfe16396fb9a016414/)
+
+- [使用ffmpeg把mp4转换为NV12文件](http://xilinx.eetrend.com/content/2021/100112585.html)
