@@ -87,3 +87,5 @@ libswscale： 实现了色彩转换和缩放工能。
 - [如何使用FFmpeg filter对YUV进行图像处理](https://www.codenong.com/j5dfe16396fb9a016414/)
 
 - [使用ffmpeg把mp4转换为NV12文件](http://xilinx.eetrend.com/content/2021/100112585.html)
+
+- [ffmpeg解码的基本流程详解](https://www.shuzhiduo.com/A/pRdBqO8n5n/)
