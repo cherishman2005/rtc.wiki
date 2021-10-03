@@ -71,3 +71,5 @@ libswscale： 实现了色彩转换和缩放工能。
 - [https://github.com/mobinsheng](https://github.com/mobinsheng)
 
 - [音视频编解码流程与如何使用 FFMPEG 命令进行音视频处理](https://blog.csdn.net/agora_cloud/article/details/120306803)
+
+- [如何使用FFmpeg filter对YUV进行图像处理](https://www.codenong.com/j5dfe16396fb9a016414/)
