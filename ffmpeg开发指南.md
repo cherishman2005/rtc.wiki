@@ -31,6 +31,13 @@ ffmpeg -h encoder=h264_nvenc
 ffmpeg -i media2_0.mp4 -r 30 -s hd720 media2_720p.mp4
 ```
 
+### mp4转flv
+
+将音频视频流从MP4直接转FLV：
+```
+ffmpeg -i 输入.mp4 -vcodec copy -acodec copy 输出.flv
+```
+
 # ffplay
 
 ## ffplay播放
