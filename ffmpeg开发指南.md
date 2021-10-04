@@ -89,3 +89,5 @@ libswscale： 实现了色彩转换和缩放工能。
 - [使用ffmpeg把mp4转换为NV12文件](http://xilinx.eetrend.com/content/2021/100112585.html)
 
 - [ffmpeg解码的基本流程详解](https://www.shuzhiduo.com/A/pRdBqO8n5n/)
+
+- [ffmpeg(1) - Linux man page](https://linux.die.net/man/1/ffmpeg)
