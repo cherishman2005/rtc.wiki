@@ -3,8 +3,11 @@
 FFmpeg的作用：
 
 FFmpeg是一个优秀的多媒体框架；
+
 FFmpeg可以运行在Linux，Mac，Windows等平台；
+
 FFmpeg可以解码，编码，转码，复用，解复用，过滤音视频数据。
+
 播放器基本架构：
 
 ![image](https://user-images.githubusercontent.com/17688273/138993009-6da7370d-94da-476f-9716-2177895b7ad8.png)
