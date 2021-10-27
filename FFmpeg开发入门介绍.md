@@ -1,4 +1,4 @@
-# FFmpeg开发：入门介绍
+# FFmpeg开发入门介绍
 
 FFmpeg的作用：
 
