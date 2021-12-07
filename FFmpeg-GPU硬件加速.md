@@ -4,7 +4,7 @@ GPU加速视频处理集成到最流行的开源多媒体工具中。
 
 FFmpeg是最流行的开源多媒体操作工具之一，它有一个插件库，可以应用于音频和视频处理管道的各个部分，并在世界各地得到广泛采用。
 
-视频编码、解码和转码是FFmpeg最流行的应用之一。由于FFmpeg和libav社区的支持以及NVIDIA工程师的贡献，这两个工具现在都支持本机NVIDIA GPU硬件加速的视频编码和解码，通过整合NVIDIA视频编解码器SDK。
+视频编码、解码和转码是FFmpeg最流行的应用之一。由于FFmpeg和libav社区的支持以及NVIDIA工程师的贡献，这两个工具现在都支持NVIDIA GPU硬件加速的视频编码和解码，通过整合NVIDIA视频编解码器SDK。
 
 利用FFmpeg的音频编解码器、流muxing和RTP协议，FFmpeg与NVIDIA视频编解码器SDK的集成实现了高性能硬件加速的视频管道。
 
