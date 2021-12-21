@@ -23,6 +23,16 @@
 
 ```
 
+## YUV格式
+
+* I420
+* YV12
+* NV12
+* NV21
+
+![image](https://user-images.githubusercontent.com/17688273/146864802-74372440-dc4c-4c98-a4b2-89de259a4f5b.png)
+
+
 # 参考链接
 
 - [YUV 格式与 RGB 格式的相互转换公式及C++ 代码](https://blog.csdn.net/liyuanbhu/article/details/68951683)
