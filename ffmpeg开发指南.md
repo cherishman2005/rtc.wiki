@@ -42,6 +42,17 @@ ffmpeg -i 输入.mp4 -vcodec copy -acodec copy 输出.flv
 
 在使用FFMpeg时，发现使用选项“-pixel_format nv12”时，得到的文件实际上是yuv420p格式的，不是NV12格式。需要使用选项“-pix_fmt nv12”，才能得到NV12格式的文件。如果格式不对，播放出来的图像是不正确的。
 
+### yuv
+
+1、查看支持的YUV格式
+```
+ffmpeg -pix_fmts
+```
+
+2、对YUV格式进行转换
+```
+ffmpeg -pix_fmt yuv420p -s 176x144 -i carphone_qcif.yuv -pix_fmt nv12 carphone_qcif_nv12.yuv
+``
 
 # ffplay
 
