@@ -52,7 +52,7 @@ ffmpeg -pix_fmts
 2、对YUV格式进行转换
 ```
 ffmpeg -pix_fmt yuv420p -s 176x144 -i carphone_qcif.yuv -pix_fmt nv12 carphone_qcif_nv12.yuv
-``
+```
 
 # ffplay
 
