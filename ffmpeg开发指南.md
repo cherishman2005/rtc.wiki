@@ -69,6 +69,12 @@ ffplay -i output.flv
 ffplay -f rawvideo -video_size 1280x720  2314776959-1280x720.yuv
 ```
 
+## 播放yuv(nv12)
+
+```
+ffplay.exe  -pix_fmt nv12 -f rawvideo -video_size 720x1280 2314776959-720x1280_hw.yuv
+```
+
 # FFMPEG 目录及作用
 
 libavcodec： 提供了一系列编码器的实现。
